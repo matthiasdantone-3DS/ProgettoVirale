@@ -1,5 +1,7 @@
 # Progetto Virale
 
+**Sito online:** https://matthiasdantone-3ds.github.io/ProgettoVirale/
+
 Simulatore interattivo in italiano che spiega con un esempio cosa si rompe per primo quando un progetto diventa virale.
 
 - Cursore degli utenti da **10 a 1.000.000** (scala logaritmica).
